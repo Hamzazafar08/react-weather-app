@@ -31,24 +31,7 @@ A clean, beginner‑friendly **weather lookup app** built with **React 19**, **V
 
 ---
 
-## 🗂 Project Structure
 
-```
-mini-project-react/
-└─ mini-project-react/
-   ├─ index.html
-   ├─ package.json
-   ├─ src/
-   │  ├─ main.jsx
-   │  ├─ App.jsx
-   │  ├─ App.css
-   │  ├─ index.css
-   │  ├─ WeatherApp.jsx
-   │  ├─ SearchBox.jsx
-   │  ├─ SearchBox.css
-   │  ├─ InfoBox.jsx
-   │  └─ InfoBox.css
-   └─ src/assets/react.svg
 ```
 
 **Key components**
@@ -170,3 +153,4 @@ Never commit your real API key. Use `.env` (listed above) and add `.env` to `.gi
 ## 🙋 Support
 
 Open an issue or discussion with your feature ideas or bug reports.
+
